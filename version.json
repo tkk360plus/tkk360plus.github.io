@@ -1,14 +1,13 @@
 {
- "ver": "v9.1",
- "date": "30/11/2026",
+ "ver": "v9.2",
+ "date": "03/12/2026",
  "items": [
-  "Bình đồ tuyến: 2 ô \"Cao độ HT\" (tất cả điểm đo, số bên phải đường mặt cắt, lớp CDO) và \"Cao độ TK\" (điểm…",
-  "Màn hình chính: tên cọc ở giữa (chữ to hơn), S đào / S đắp thu gọn 1 hàng góc trên trái, hình mặt cắt canh…",
-  "Khung tên riêng",
-  "Nhập tay mặt cắt",
-  "Cài đặt → Lằn giữa mặt cắt"
+  "Bảng tổng hợp khối lượng nhiều kênh",
+  "Hộp Thiết kế Kênh",
+  "Kiểm tra trước khi xuất",
+  "Bề rộng khảo sát"
  ],
  "page": "https://tkk360plus.github.io/",
- "win": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.1/TKK360plus-Setup-v9.1.exe",
- "win7": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.1/TKK360plus-Win7-Setup-v9.1.exe"
+ "win": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.2/TKK360plus-Setup-v9.2.exe",
+ "win7": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.2/TKK360plus-Win7-Setup-v9.2.exe"
 }
