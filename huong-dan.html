@@ -251,6 +251,13 @@ ol.steps > li { margin-bottom: 6px; }
   <li><span class="btn">Xuất Excel tổng hợp</span>: sheet <b>TỔNG KHỐI LƯỢNG KÊNH</b> + mỗi kênh 1 sheet chi tiết. Số liệu ở sheet tổng là công thức lấy từ dòng Tổng của từng sheet, sửa sheet chi tiết thì sheet tổng tự cập nhật.</li>
   <li>Cột <b>Bđáy / C.Tđáy / Mái</b> lấy theo thông số thực của các mặt cắt (kể cả sửa riêng, sửa nhóm). Kênh có nhiều đoạn thông số khác nhau thì dưới dòng kênh tự có các dòng <b>"Từ Km… đến Km…"</b>, mỗi đoạn chiều dài + khối lượng riêng; điểm chia là mặt cắt cuối của đoạn trước. Dòng Tổng cộng chỉ cộng dòng kênh.</li>
 </ol>
+<h3>Xuất bản vẽ nhiều kênh (v9.3)</h3>
+<ol class="steps">
+  <li><span class="path">File → Xuất bản vẽ nhiều kênh…</span> → <span class="btn">Chọn thư mục gói…</span> (vd thư mục FILE TKK chứa mỗi kênh 1 thư mục con). App tìm mọi file dự án <b>.json</b>, liệt kê STT (số đầu tên thư mục), Hạng mục, số mặt cắt, chiều dài.</li>
+  <li>Tick kênh cần xuất, chọn bản vẽ (cắt ngang / cắt dọc / bình đồ, TK / HT) và dạng file <b>DXF</b> / <b>PDF</b>.</li>
+  <li><b>Có bìa ngăn</b>: thêm tờ bìa A3 có khung và dòng chữ <b>"STT. Tên kênh: L=…M"</b> ở giữa (vd <i>1. Kênh Tập Đoàn 1: L=481M</i>). PDF: bìa là tờ đầu của file; DXF: file riêng <b>Bia ngan.dxf</b>.</li>
+  <li><span class="btn">Xuất</span>: mỗi kênh xuất vào <b>chính thư mục chứa file .json</b> của kênh đó, theo cài đặt In đã lưu trong từng file. Cột Kết quả ghi số tờ từng bản vẽ; kênh có chỗ cần xem lại (lệch cân đối, mặt cắt quá gần…) hiện dòng ⚠. Gói 27 kênh DXF + PDF + bìa xong khoảng 30 giây.</li>
+</ol>
 
 <h2 id="dxf">11. In bản vẽ (xuất DXF)</h2>
 <p><span class="path">File → In bản vẽ (xuất DXF)…</span> hoặc nút 🖨. Cửa sổ có 2 thẻ <b>Trắc ngang</b> / <b>Trắc dọc</b> để chỉnh thông số riêng của từng loại, phần <b>chung</b> (khổ giấy, kiểu khung, chiều cao chữ, hệ số bề rộng chữ) dùng cho cả hai.</p>
