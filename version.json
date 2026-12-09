@@ -1,13 +1,14 @@
 {
- "ver": "v9.2",
+ "ver": "v9.3",
  "date": "03/12/2026",
  "items": [
-  "Bảng tổng hợp khối lượng nhiều kênh",
-  "Hộp Thiết kế Kênh",
-  "Kiểm tra trước khi xuất",
-  "Bề rộng khảo sát"
+  "File → Xuất bản vẽ nhiều kênh…",
+  "Bìa ngăn (ô \"Có bìa ngăn\"): tờ A3 khung + dòng chữ \"STT. Tên kênh: L=…M\" ở giữa (STT theo số đầu tên thư mục…",
+  "Xuất Excel bề rộng khảo sát",
+  "Cắt ngang thiết kế",
+  "Mặt cắt để B = 0, m = 0, không đắp"
  ],
  "page": "https://tkk360plus.github.io/",
- "win": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.2/TKK360plus-Setup-v9.2.exe",
- "win7": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.2/TKK360plus-Win7-Setup-v9.2.exe"
+ "win": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.3/TKK360plus-Setup-v9.3.exe",
+ "win7": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.3/TKK360plus-Win7-Setup-v9.3.exe"
 }
