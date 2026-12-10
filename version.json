@@ -1,14 +1,10 @@
 {
- "ver": "v9.3",
- "date": "03/12/2026",
+ "ver": "v9.4",
+ "date": "10/12/2026",
  "items": [
-  "File → Xuất bản vẽ nhiều kênh…",
-  "Bìa ngăn (ô \"Có bìa ngăn\"): tờ A3 khung + dòng chữ \"STT. Tên kênh: L=…M\" ở giữa (STT theo số đầu tên thư mục…",
-  "Xuất Excel bề rộng khảo sát",
-  "Cắt ngang thiết kế",
-  "Mặt cắt để B = 0, m = 0, không đắp"
+  "Cắt ngang: Số hàng \"Tự động\" thử 4 hàng / tờ trước (giữ tỷ lệ, không lọt mới lùi 3 → 2 → 1) – cắt ngang hiện…"
  ],
  "page": "https://tkk360plus.github.io/",
- "win": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.3/TKK360plus-Setup-v9.3.exe",
- "win7": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.3/TKK360plus-Win7-Setup-v9.3.exe"
+ "win": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.4/TKK360plus-Setup-v9.4.exe",
+ "win7": "https://github.com/tkk360plus/tkk360plus.github.io/releases/download/v9.4/TKK360plus-Win7-Setup-v9.4.exe"
 }
